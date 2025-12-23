@@ -1,0 +1,43 @@
+{
+  "properties": [
+    {
+      "name": "baolema.datasource.driver-class-name",
+      "type": "java.lang.String",
+      "description": "Description for baolema.datasource.driver-class-name."
+    },
+    {
+      "name": "baolema.datasource.url",
+      "type": "java.lang.String",
+      "description": "Description for baolema.datasource.url."
+    },
+    {
+      "name": "baolema.datasource.username",
+      "type": "java.lang.String",
+      "description": "Description for baolema.datasource.username."
+    },
+    {
+      "name": "baolema.datasource.password",
+      "type": "java.lang.String",
+      "description": "Description for baolema.datasource.password."
+    },
+    {
+      "name": "baolema.redis.host",
+      "type": "java.lang.String",
+      "description": "Description for baolema.redis.host."
+    },
+    {
+      "name": "baolema.redis.port",
+      "type": "java.lang.String",
+      "description": "Description for baolema.redis.port."
+    },
+    {
+      "name": "baolema.redis.password",
+      "type": "java.lang.String",
+      "description": "Description for baolema.redis.password."
+    },
+    {
+      "name": "baolema.redis.database",
+      "type": "java.lang.String",
+      "description": "Description for baolema.redis.database."
+    }
+  ] }

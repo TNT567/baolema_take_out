@@ -1,0 +1,56 @@
+server:
+  port: 8081
+
+spring:
+  profiles:
+    active: dev
+  datasource:
+    driver-class-name: ${baolema.datasource.driver-class-name}
+    url: ${baolema.datasource.url}
+    username: ${baolema.datasource.username}
+    password: ${baolema.datasource.password}
+  data:
+    redis:
+      host: ${baolema.redis.host}
+      port: ${baolema.redis.port}
+      password: ${baolema.redis.password}
+      database: ${baolema.redis.database}
+
+
+mybatis:
+
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.example.entity
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true
+
+login-reg:
+  jwt:
+    employee-secret-key: cyh_handsome
+    employee-ttl: 864000000
+    employee-token-name: Authorization
+    user-secret-key: user_handsome
+    user-ttl: 864000000
+    user-token-name: Authorization
+
+baolema:
+  wechat:
+    appid: ${baolema.wechat.appid}
+    secret: ${baolema.wechat.secret}
+
+  jwt:
+    # 设置jwt签名加密时使用的秘钥
+    admin-secret-key: cyh_handsome
+    # 设置jwt过期时间
+    admin-ttl: 86400000
+    # 设置前端传递过来的令牌名称
+    admin-token-name: token
+    user-secret-key: user_handsome
+    user-ttl: 86400000
+    user-token-name: authentication
+
+  shop:
+    address: 广东省广州市黄埔区广州商学院
+  baidu:
+    ak: ePMydufnJzBBTQlrzKwxAmlpRApLxmOW
